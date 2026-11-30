@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Cuvinte cheie: [cupon Libris](https://cuponoman.ro/magazin/libris), [cod promotional Libris](https://cuponoman.ro/magazin/libris), [cod reducere Libris](https://cuponoman.ro/magazin/libris), [voucher Libris](https://cuponoman.ro/magazin/libris) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/libris](https://cuponoman.ro/magazin/libris)...
